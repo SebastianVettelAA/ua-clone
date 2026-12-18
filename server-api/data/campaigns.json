@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cmp-1",
+    "slug": "kis-sezonu-outlet",
+    "title": "Kış Sezonu Outlet",
+    "subtitle": "Seçili performans giyim ve ayakkabı modellerinde büyük fırsat.",
+    "discountText": "%35’e Varan İndirim",
+    "bannerImageUrl": "https://placehold.co/1400x500/111111/ef4444?text=KIS%20OUTLET%20%2535%20INDIRIM",
+    "targetUrl": "/outlet",
+    "active": true,
+    "endsAt": "2027-01-31T23:59:59Z"
+  },
+  {
+    "id": "cmp-2",
+    "slug": "hovr-kosu-festivali",
+    "title": "UA HOVR Koşu Haftası",
+    "subtitle": "Tüm HOVR koşu ayakkabılarında ekstra hızlı kargo.",
+    "discountText": "Ücretsiz Ekspres Kargo",
+    "bannerImageUrl": "https://placehold.co/1400x500/0f172a/38bdf8?text=UA%20HOVR%20KOSU%20HAFTASI",
+    "targetUrl": "/collection/ua-hovr",
+    "active": true,
+    "endsAt": "2027-01-15T23:59:59Z"
+  },
+  {
+    "id": "cmp-3",
+    "slug": "project-rock-yeni-sezon",
+    "title": "Project Rock Yeni Sezon",
+    "subtitle": "Salondaki her tekrar için yenilenen koleksiyon.",
+    "discountText": "Yeni Koleksiyon",
+    "bannerImageUrl": "https://placehold.co/1400x500/171717/fbbf24?text=PROJECT%20ROCK%20YENI%20SEZON",
+    "targetUrl": "/collection/project-rock",
+    "active": true,
+    "endsAt": "2027-02-28T23:59:59Z"
+  },
+  {
+    "id": "cmp-4",
+    "slug": "kadin-tayt-set",
+    "title": "Kadın Stüdyo Seçkisi",
+    "subtitle": "Tayt ve spor sütyeni kombinasyonlarında özel fiyatlar.",
+    "discountText": "%20 Avantaj",
+    "bannerImageUrl": "https://placehold.co/1400x500/1e293b/f472b6?text=KADIN%20STUDYO%20SECKISI",
+    "targetUrl": "/category/kadin-tayt-ve-alt",
+    "active": true,
+    "endsAt": "2027-01-20T23:59:59Z"
+  }
+]

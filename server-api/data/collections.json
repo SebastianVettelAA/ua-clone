@@ -1,0 +1,74 @@
+[
+  {
+    "id": "col-1",
+    "slug": "ua-hovr",
+    "name": "UA HOVR",
+    "tagline": "Sıfır Yerçekimi Hissi",
+    "description": "Enerji geri dönüşü sağlayan yastıklama teknolojisiyle her adımda daha ileri.",
+    "imageUrl": "https://placehold.co/900x600/0a0a0a/ef4444?text=UA%20HOVR",
+    "productCount": 8
+  },
+  {
+    "id": "col-2",
+    "slug": "ua-charged",
+    "name": "UA Charged",
+    "tagline": "Hızlı Tepki, Keskin Destek",
+    "description": "Darbe emici orta taban ile koşu ve çok yönlü antrenmanlarda maksimum denge.",
+    "imageUrl": "https://placehold.co/900x600/111827/60a5fa?text=UA%20Charged",
+    "productCount": 20
+  },
+  {
+    "id": "col-3",
+    "slug": "heatgear",
+    "name": "HeatGear",
+    "tagline": "Serin, Kuru ve Hafif",
+    "description": "Sıcak havalarda teri hızla dışarı atan nefes alabilir performans kumaşı.",
+    "imageUrl": "https://placehold.co/900x600/1c1917/f59e0b?text=HeatGear",
+    "productCount": 7
+  },
+  {
+    "id": "col-4",
+    "slug": "coldgear",
+    "name": "ColdGear",
+    "tagline": "Soğukta Sıcak Kal",
+    "description": "Vücut ısısını hapseden çift katmanlı iç yüzey ile kış antrenmanlarına hazır.",
+    "imageUrl": "https://placehold.co/900x600/0f172a/38bdf8?text=ColdGear",
+    "productCount": 18
+  },
+  {
+    "id": "col-5",
+    "slug": "project-rock",
+    "name": "Project Rock",
+    "tagline": "Sınırları Zorla",
+    "description": "Ağır antrenmanlar için tasarlanmış dayanıklı ekipman ve tekstil koleksiyonu.",
+    "imageUrl": "https://placehold.co/900x600/171717/fbbf24?text=Project%20Rock",
+    "productCount": 9
+  },
+  {
+    "id": "col-6",
+    "slug": "curry-brand",
+    "name": "Curry Brand",
+    "tagline": "Sahada Kontrol",
+    "description": "Üstün zemin tutuşu ve çeviklik sunan basketbol ayakkabısı ve giyim serisi.",
+    "imageUrl": "https://placehold.co/900x600/1e1b4b/c4b5fd?text=Curry%20Brand",
+    "productCount": 18
+  },
+  {
+    "id": "col-7",
+    "slug": "ua-flow",
+    "name": "UA Flow",
+    "tagline": "Hafiflik ve Zemin Tutuşu",
+    "description": "Kauçuksuz tek parça taban teknolojisi ile rekor hafiflik ve hız.",
+    "imageUrl": "https://placehold.co/900x600/14532d/86efac?text=UA%20Flow",
+    "productCount": 9
+  },
+  {
+    "id": "col-8",
+    "slug": "unstoppable",
+    "name": "Unstoppable",
+    "tagline": "Günlük Performans",
+    "description": "Dört yöne esneyen su itici dokuma kumaşlarla şehirden salona kesintisiz stil.",
+    "imageUrl": "https://placehold.co/900x600/27272a/f4f4f5?text=Unstoppable",
+    "productCount": 18
+  }
+]

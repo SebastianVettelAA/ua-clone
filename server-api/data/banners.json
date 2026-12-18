@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ban-1",
+    "title": "SINIRLARINI YENİDEN ÇİZ",
+    "subtitle": "UA HOVR Infinite Pro ile her kilometrede üstün enerji geri dönüşü.",
+    "ctaLabel": "Koleksiyonu Keşfet",
+    "ctaUrl": "/collection/ua-hovr",
+    "imageUrl": "https://placehold.co/1600x700/09090b/ffffff?text=UA%20HOVR%20INFINITE%20PRO",
+    "theme": "dark",
+    "placement": "hero",
+    "sortOrder": 1
+  },
+  {
+    "id": "ban-2",
+    "title": "PROJECT ROCK: YENİ EKİPMAN",
+    "subtitle": "Ağır antrenmanlar için tasarlanmış dayanıklı tekstil ve ayakkabı serisi.",
+    "ctaLabel": "Alışverişe Başla",
+    "ctaUrl": "/collection/project-rock",
+    "imageUrl": "https://placehold.co/1600x700/18181b/fbbf24?text=PROJECT%20ROCK%20ANTRENMAN",
+    "theme": "dark",
+    "placement": "hero",
+    "sortOrder": 2
+  },
+  {
+    "id": "ban-3",
+    "title": "OUTLET FIRSATLARI",
+    "subtitle": "Seçili ürünlerde %35’e varan indirimleri kaçırma.",
+    "ctaLabel": "Outlet’i İncele",
+    "ctaUrl": "/outlet",
+    "imageUrl": "https://placehold.co/1600x700/991b1b/ffffff?text=OUTLET%20%2535%20INDIRIM",
+    "theme": "dark",
+    "placement": "hero",
+    "sortOrder": 3
+  },
+  {
+    "id": "ban-4",
+    "title": "KADIN MERIDIAN SERİSİ",
+    "subtitle": "Yumuşak doku, ter tutmayan yapı ve yüksek destek.",
+    "ctaLabel": "Kadın Koleksiyonu",
+    "ctaUrl": "/category/kadin-tayt-ve-alt",
+    "imageUrl": "https://placehold.co/1400x520/1e293b/f8fafc?text=KADIN%20MERIDIAN%20SERISI",
+    "theme": "dark",
+    "placement": "mid",
+    "sortOrder": 1
+  },
+  {
+    "id": "ban-5",
+    "title": "TÜM SİPARİŞLERDE ÜCRETSİZ İADE",
+    "subtitle": "14 gün içinde koşulsuz kolay iade ve değişim imkanı.",
+    "ctaLabel": "Koşulları Gör",
+    "ctaUrl": "/returns",
+    "imageUrl": "https://placehold.co/1400x320/f3f4f6/111111?text=UCRETSIZ%20IADE%20%26%20DEGISIM",
+    "theme": "light",
+    "placement": "promo",
+    "sortOrder": 1
+  }
+]

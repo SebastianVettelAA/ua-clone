@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "erkek-ayakkabi",
+    "name": "Erkek Ayakkabı",
+    "gender": "men",
+    "description": "Koşu, antrenman ve günlük kullanım için yüksek performanslı erkek spor ayakkabılar.",
+    "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Erkek%20Ayakkabi",
+    "sortOrder": 1,
+    "productCount": 11
+  },
+  {
+    "id": "cat-2",
+    "slug": "kadin-ayakkabi",
+    "name": "Kadın Ayakkabı",
+    "gender": "women",
+    "description": "Hafif ve destekleyici kadın koşu, stüdyo ve günlük spor ayakkabı modelleri.",
+    "imageUrl": "https://placehold.co/800x1000/1f2937/f3f4f6?text=Kadin%20Ayakkabi",
+    "sortOrder": 2,
+    "productCount": 11
+  },
+  {
+    "id": "cat-3",
+    "slug": "cocuk-ayakkabi",
+    "name": "Çocuk Ayakkabı",
+    "gender": "kids",
+    "description": "Okul, oyun ve spor için dayanıklı ve esnek çocuk ayakkabıları.",
+    "imageUrl": "https://placehold.co/800x1000/374151/f3f4f6?text=Cocuk%20Ayakkabi",
+    "sortOrder": 3,
+    "productCount": 10
+  },
+  {
+    "id": "cat-4",
+    "slug": "erkek-ust-giyim",
+    "name": "Erkek Üst Giyim",
+    "gender": "men",
+    "description": "Ter tutmayan tişörtler, sweatshirtler ve performans üstleri.",
+    "imageUrl": "https://placehold.co/800x1000/18181b/f3f4f6?text=Erkek%20Ust%20Giyim",
+    "sortOrder": 4,
+    "productCount": 11
+  },
+  {
+    "id": "cat-5",
+    "slug": "erkek-alt-giyim",
+    "name": "Erkek Alt Giyim",
+    "gender": "men",
+    "description": "Antrenman şortları, eşofman altları ve koşu taytları.",
+    "imageUrl": "https://placehold.co/800x1000/27272a/f3f4f6?text=Erkek%20Alt%20Giyim",
+    "sortOrder": 5,
+    "productCount": 11
+  },
+  {
+    "id": "cat-6",
+    "slug": "kadin-ust-giyim",
+    "name": "Kadın Üst Giyim",
+    "gender": "women",
+    "description": "Nefes alabilen spor üstleri, atletler ve kapüşonlu sweatshirtler.",
+    "imageUrl": "https://placehold.co/800x1000/3f3f46/f3f4f6?text=Kadin%20Ust%20Giyim",
+    "sortOrder": 6,
+    "productCount": 11
+  },
+  {
+    "id": "cat-7",
+    "slug": "kadin-tayt-ve-alt",
+    "name": "Kadın Tayt ve Alt",
+    "gender": "women",
+    "description": "Yüksek belli antrenman taytları, şortlar ve eşofman altları.",
+    "imageUrl": "https://placehold.co/800x1000/0f172a/f3f4f6?text=Kadin%20Tayt%20%26%20Alt",
+    "sortOrder": 7,
+    "productCount": 11
+  },
+  {
+    "id": "cat-8",
+    "slug": "spor-sutyenleri",
+    "name": "Spor Sütyenleri",
+    "gender": "women",
+    "description": "Düşük, orta ve yüksek destekli ergonomik spor sütyeni serileri.",
+    "imageUrl": "https://placehold.co/800x1000/1e293b/f3f4f6?text=Spor%20Sutyenleri",
+    "sortOrder": 8,
+    "productCount": 10
+  },
+  {
+    "id": "cat-9",
+    "slug": "cocuk-giyim",
+    "name": "Çocuk Giyim",
+    "gender": "kids",
+    "description": "Hareket özgürlüğü sunan çocuk tişört, şort ve eşofman takımları.",
+    "imageUrl": "https://placehold.co/800x1000/334155/f3f4f6?text=Cocuk%20Giyim",
+    "sortOrder": 9,
+    "productCount": 10
+  },
+  {
+    "id": "cat-10",
+    "slug": "aksesuar-ve-canta",
+    "name": "Aksesuar ve Çanta",
+    "gender": "unisex",
+    "description": "Spor çantaları, sırt çantaları, şapkalar, çoraplar ve mataralar.",
+    "imageUrl": "https://placehold.co/800x1000/171717/f3f4f6?text=Aksesuar%20%26%20Canta",
+    "sortOrder": 10,
+    "productCount": 11
+  }
+]
