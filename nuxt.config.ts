@@ -8,6 +8,10 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
   ],
 
+  components: [
+    { path: '~/components', pathPrefix: false },
+  ],
+
   typescript: {
     strict: true,
     typeCheck: false,
