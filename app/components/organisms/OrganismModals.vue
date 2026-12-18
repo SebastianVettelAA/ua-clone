@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const uiStore = useUiStore()
-const { login, loading } = useAuth()
+const { login, loginWithGoogle, loading } = useAuth()
 const { addProductToCart } = useCart()
 const { errors, rules, validateForm, clearErrors } = useFormValidation()
 
@@ -37,6 +37,16 @@ async function submitLogin(): Promise<void> {
   const res = await login(loginEmail.value, loginPassword.value)
   if (!res.ok) {
     loginError.value = res.error || 'Giriş yapılamadı.'
+    return
+  }
+  uiStore.closeModal()
+}
+
+async function submitGoogleLogin(): Promise<void> {
+  loginError.value = ''
+  const res = await loginWithGoogle()
+  if (!res.ok) {
+    loginError.value = res.error || 'Google ile giriş yapılamadı.'
     return
   }
   uiStore.closeModal()
@@ -80,6 +90,17 @@ function addQuickView(): void {
             Giriş Yap
           </AtomButton>
         </form>
+
+        <div class="my-4 flex items-center gap-3 text-[11px] uppercase tracking-wider text-neutral-400">
+          <span class="h-px flex-1 bg-neutral-200" />
+          <span>veya</span>
+          <span class="h-px flex-1 bg-neutral-200" />
+        </div>
+
+        <AtomButton type="button" variant="outline" full-width :disabled="loading" @click="submitGoogleLogin">
+          Google ile Giriş Yap
+        </AtomButton>
+
         <div class="mt-4 flex justify-between text-xs text-neutral-600">
           <NuxtLink to="/register" class="underline" @click="uiStore.closeModal()">Hesap Oluştur</NuxtLink>
           <NuxtLink to="/forgot-password" class="underline" @click="uiStore.closeModal()">Şifremi Unuttum</NuxtLink>

@@ -4,7 +4,7 @@ definePageMeta({
   middleware: ['guest'],
 })
 
-const { register, loading } = useAuth()
+const { register, loginWithGoogle, loading } = useAuth()
 const { errors, rules, validateForm, clearErrors } = useFormValidation()
 
 const displayName = ref('')
@@ -31,6 +31,16 @@ async function handleSubmit(): Promise<void> {
   const res = await register(displayName.value, email.value, password.value, phone.value)
   if (!res.ok) {
     serverError.value = res.error || 'Kayıt oluşturulamadı.'
+    return
+  }
+  await navigateTo('/account/profile')
+}
+
+async function handleGoogleRegister(): Promise<void> {
+  serverError.value = ''
+  const res = await loginWithGoogle()
+  if (!res.ok) {
+    serverError.value = res.error || 'Google ile devam edilemedi.'
     return
   }
   await navigateTo('/account/profile')
@@ -69,6 +79,17 @@ async function handleSubmit(): Promise<void> {
         Kayıt Ol
       </AtomButton>
     </form>
+
+    <div class="my-4 flex items-center gap-3 text-[11px] uppercase tracking-wider text-neutral-400">
+      <span class="h-px flex-1 bg-neutral-200" />
+      <span>veya</span>
+      <span class="h-px flex-1 bg-neutral-200" />
+    </div>
+
+    <AtomButton type="button" variant="outline" full-width size="lg" :disabled="loading" @click="handleGoogleRegister">
+      Google ile Devam Et
+    </AtomButton>
+
     <p class="mt-5 text-center text-xs text-neutral-600">
       Zaten hesabın var mı? <NuxtLink to="/login" class="font-semibold underline">Giriş Yap</NuxtLink>
     </p>

@@ -1,8 +1,10 @@
 import {
+  GoogleAuthProvider,
   createUserWithEmailAndPassword,
   onAuthStateChanged,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
   updateProfile,
 } from 'firebase/auth'
@@ -21,6 +23,12 @@ function mapAuthError(code: string): string {
       return 'Şifre en az 6 karakter olmalıdır.'
     case 'auth/too-many-requests':
       return 'Çok fazla deneme yapıldı. Lütfen biraz sonra tekrar deneyin.'
+    case 'auth/popup-closed-by-user':
+      return 'Google giriş penceresi kapatıldı.'
+    case 'auth/popup-blocked':
+      return 'Tarayıcı açılır pencereyi engelledi. Lütfen izin verip tekrar deneyin.'
+    case 'auth/account-exists-with-different-credential':
+      return 'Bu e-posta adresi farklı bir giriş yöntemiyle kayıtlı.'
     default:
       return 'Kimlik doğrulama işlemi sırasında bir hata oluştu.'
   }
@@ -96,6 +104,57 @@ export function useAuth() {
       const code = (err as { code?: string }).code || ''
       const message = mapAuthError(code)
       return { ok: false, error: message }
+    } finally {
+      authStore.setLoading(false)
+    }
+  }
+
+  async function loginWithGoogle(): Promise<{ ok: boolean; error?: string }> {
+    const fb = getFirebase()
+    if (!fb?.isConfigured || !fb.auth || !fb.db) {
+      return { ok: false, error: 'Firebase yapılandırması bulunamadı (.env kontrol edin).' }
+    }
+    authStore.setLoading(true)
+    try {
+      const provider = new GoogleAuthProvider()
+      provider.setCustomParameters({ prompt: 'select_account' })
+      const credential = await signInWithPopup(fb.auth, provider)
+      const firebaseUser = credential.user
+
+      const userRef = doc(fb.db, 'users', firebaseUser.uid)
+      const existingSnap = await getDoc(userRef)
+      const now = new Date().toISOString()
+
+      let profile: UserProfile
+      if (existingSnap.exists()) {
+        const data = existingSnap.data() as Partial<UserProfile>
+        profile = {
+          uid: firebaseUser.uid,
+          email: firebaseUser.email || data.email || '',
+          displayName: data.displayName || firebaseUser.displayName || 'Üye',
+          phone: data.phone || '',
+          createdAt: data.createdAt || now,
+          updatedAt: now,
+        }
+        await setDoc(userRef, { updatedAt: now }, { merge: true })
+      } else {
+        profile = {
+          uid: firebaseUser.uid,
+          email: firebaseUser.email || '',
+          displayName: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || 'Üye',
+          phone: '',
+          createdAt: now,
+          updatedAt: now,
+        }
+        await setDoc(userRef, profile)
+      }
+
+      authStore.setUser(profile)
+      toast.success('Hoş geldiniz', 'Google hesabınızla giriş yapıldı.')
+      return { ok: true }
+    } catch (err: unknown) {
+      const code = (err as { code?: string }).code || ''
+      return { ok: false, error: mapAuthError(code) }
     } finally {
       authStore.setLoading(false)
     }
@@ -195,6 +254,7 @@ export function useAuth() {
     initialized: computed(() => authStore.initialized),
     initAuthListener,
     login,
+    loginWithGoogle,
     register,
     logout,
     resetPassword,

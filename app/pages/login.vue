@@ -5,7 +5,7 @@ definePageMeta({
 })
 
 const route = useRoute()
-const { login, loading } = useAuth()
+const { login, loginWithGoogle, loading } = useAuth()
 const { errors, rules, validateForm, clearErrors } = useFormValidation()
 
 const email = ref('')
@@ -24,6 +24,17 @@ async function handleSubmit(): Promise<void> {
   const res = await login(email.value, password.value)
   if (!res.ok) {
     serverError.value = res.error || 'Giriş yapılamadı.'
+    return
+  }
+  const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/account/profile'
+  await navigateTo(redirect)
+}
+
+async function handleGoogleLogin(): Promise<void> {
+  serverError.value = ''
+  const res = await loginWithGoogle()
+  if (!res.ok) {
+    serverError.value = res.error || 'Google ile giriş yapılamadı.'
     return
   }
   const redirect = typeof route.query.redirect === 'string' ? route.query.redirect : '/account/profile'
@@ -50,6 +61,17 @@ async function handleSubmit(): Promise<void> {
         Giriş Yap
       </AtomButton>
     </form>
+
+    <div class="my-4 flex items-center gap-3 text-[11px] uppercase tracking-wider text-neutral-400">
+      <span class="h-px flex-1 bg-neutral-200" />
+      <span>veya</span>
+      <span class="h-px flex-1 bg-neutral-200" />
+    </div>
+
+    <AtomButton type="button" variant="outline" full-width size="lg" :disabled="loading" @click="handleGoogleLogin">
+      Google ile Giriş Yap
+    </AtomButton>
+
     <div class="mt-5 flex justify-between text-xs text-neutral-600">
       <NuxtLink to="/register" class="underline hover:text-neutral-950">Hesap Oluştur</NuxtLink>
       <NuxtLink to="/forgot-password" class="underline hover:text-neutral-950">Şifremi Unuttum</NuxtLink>
