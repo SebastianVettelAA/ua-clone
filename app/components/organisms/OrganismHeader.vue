@@ -109,14 +109,15 @@ const menuItems: MegaMenuItem[] = [
         heading: 'ÜST GİYİM',
         links: [
           { label: 'Tişörtler', to: '/category/erkek-ust-giyim?search=Tişört' },
-          { label: 'Sweatshirt ve Kapüşonlular', to: '/category/erkek-ust-giyim?search=Sweatshirt' },
+          { label: 'Sweat ve Kapüşonlular', to: '/category/erkek-ust-giyim?search=Sweat' },
           { label: 'Atletler', to: '/category/erkek-ust-giyim?search=Atlet' },
         ],
       },
       {
         heading: 'ALT GİYİM',
         links: [
-          { label: 'Eşofman Altları', to: '/category/erkek-alt-giyim?search=Eşofman' },
+          { label: 'Jogger Eşofman Altları', to: '/category/erkek-alt-giyim?search=Jogger' },
+          { label: 'Pantolonlar', to: '/category/erkek-alt-giyim?search=Pantolon' },
           { label: 'Taytlar', to: '/category/erkek-alt-giyim?search=Tayt' },
           { label: 'Şortlar', to: '/category/erkek-alt-giyim?search=Şort' },
         ],
@@ -167,7 +168,7 @@ const menuItems: MegaMenuItem[] = [
         heading: 'ÜST GİYİM',
         links: [
           { label: 'Tişörtler', to: '/category/kadin-ust-giyim?search=Tişört' },
-          { label: 'Sweatshirtler', to: '/category/kadin-ust-giyim?search=Sweatshirt' },
+          { label: 'Sweat ve Kapüşonlular', to: '/category/kadin-ust-giyim?search=Sweat' },
           { label: 'Atletler', to: '/category/kadin-ust-giyim?search=Atlet' },
           { label: 'Spor Sütyenleri', to: '/category/spor-sutyenleri' },
         ],

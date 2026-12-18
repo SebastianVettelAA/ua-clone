@@ -91,7 +91,7 @@ const CATEGORY_MAP: Record<string, CategoryContext> = {
     sidebarHeadingTo: '/category/erkek-ust-giyim',
     sidebarLinks: [
       { label: 'Tişörtler', to: '/category/erkek-ust-giyim?search=Tişört', query: 'Tişört' },
-      { label: 'Sweatshirt ve Kapüşonlular', to: '/category/erkek-ust-giyim?search=Sweatshirt', query: 'Sweatshirt' },
+      { label: 'Sweat ve Kapüşonlular', to: '/category/erkek-ust-giyim?search=Sweat', query: 'Sweat' },
       { label: 'Atletler', to: '/category/erkek-ust-giyim?search=Atlet', query: 'Atlet' },
     ],
   },
@@ -106,7 +106,8 @@ const CATEGORY_MAP: Record<string, CategoryContext> = {
     sidebarHeading: 'Alt Giyim',
     sidebarHeadingTo: '/category/erkek-alt-giyim',
     sidebarLinks: [
-      { label: 'Eşofman Altları', to: '/category/erkek-alt-giyim?search=Eşofman', query: 'Eşofman' },
+      { label: 'Jogger Eşofman Altları', to: '/category/erkek-alt-giyim?search=Jogger', query: 'Jogger' },
+      { label: 'Pantolonlar', to: '/category/erkek-alt-giyim?search=Pantolon', query: 'Pantolon' },
       { label: 'Taytlar', to: '/category/erkek-alt-giyim?search=Tayt', query: 'Tayt' },
       { label: 'Şortlar', to: '/category/erkek-alt-giyim?search=Şort', query: 'Şort' },
     ],
@@ -139,7 +140,7 @@ const CATEGORY_MAP: Record<string, CategoryContext> = {
     sidebarHeadingTo: '/category/kadin-ust-giyim',
     sidebarLinks: [
       { label: 'Tişörtler', to: '/category/kadin-ust-giyim?search=Tişört', query: 'Tişört' },
-      { label: 'Sweatshirtler', to: '/category/kadin-ust-giyim?search=Sweatshirt', query: 'Sweatshirt' },
+      { label: 'Sweat ve Kapüşonlular', to: '/category/kadin-ust-giyim?search=Sweat', query: 'Sweat' },
       { label: 'Atletler', to: '/category/kadin-ust-giyim?search=Atlet', query: 'Atlet' },
     ],
   },
