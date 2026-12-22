@@ -29,11 +29,9 @@
         "id": "prod-001-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -70,10 +68,9 @@
         "id": "prod-001-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -139,11 +136,9 @@
         "id": "prod-002-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ASonic%206%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ASonic%206%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ASonic%206%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ASonic%206%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -180,10 +175,9 @@
         "id": "prod-002-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ASonic%206%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ASonic%206%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ASonic%206%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -249,11 +243,9 @@
         "id": "prod-003-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AReign%206%20Antrenman",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AReign%206%20Antrenman%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AReign%206%20Antrenman%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AReign%206%20Antrenman%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -290,10 +282,9 @@
         "id": "prod-003-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AReign%206%20Antrenman",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AReign%206%20Antrenman%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AReign%206%20Antrenman%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -359,11 +350,9 @@
         "id": "prod-004-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -400,10 +389,9 @@
         "id": "prod-004-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASurge%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -469,11 +457,9 @@
         "id": "prod-005-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -510,10 +496,9 @@
         "id": "prod-005-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0ASlipSpeed%20E%C4%9Fitim%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -579,11 +564,9 @@
         "id": "prod-006-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AArc%2096%20Sportstyle",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AArc%2096%20Sportstyle%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AArc%2096%20Sportstyle%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AArc%2096%20Sportstyle%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -620,10 +603,9 @@
         "id": "prod-006-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AArc%2096%20Sportstyle",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AArc%2096%20Sportstyle%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AArc%2096%20Sportstyle%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -689,11 +671,9 @@
         "id": "prod-007-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ALockdown%207%20Basketbol",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ALockdown%207%20Basketbol%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ALockdown%207%20Basketbol%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ALockdown%207%20Basketbol%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -730,10 +710,9 @@
         "id": "prod-007-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ALockdown%207%20Basketbol",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ALockdown%207%20Basketbol%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ALockdown%207%20Basketbol%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -799,11 +778,9 @@
         "id": "prod-008-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -840,10 +817,9 @@
         "id": "prod-008-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AAssert%2010%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -909,11 +885,9 @@
         "id": "prod-009-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AVelociti%20Elite%202",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AVelociti%20Elite%202%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AVelociti%20Elite%202%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AVelociti%20Elite%202%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -950,10 +924,9 @@
         "id": "prod-009-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AVelociti%20Elite%202",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AVelociti%20Elite%202%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AVelociti%20Elite%202%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1019,11 +992,9 @@
         "id": "prod-010-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1060,10 +1031,9 @@
         "id": "prod-010-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AEssential%20G%C3%BCnl%C3%BCk%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1129,11 +1099,9 @@
         "id": "prod-011-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1170,10 +1138,9 @@
         "id": "prod-011-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0APhantom%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1239,11 +1206,9 @@
         "id": "prod-012-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1280,10 +1245,9 @@
         "id": "prod-012-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AInfinite%20Pro%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1349,11 +1313,9 @@
         "id": "prod-013-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1390,10 +1352,9 @@
         "id": "prod-013-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ASonic%206%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1459,11 +1420,9 @@
         "id": "prod-014-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ACharged%20Commit",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ACharged%20Commit%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ACharged%20Commit%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ACharged%20Commit%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1500,10 +1459,9 @@
         "id": "prod-014-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ACharged%20Commit",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ACharged%20Commit%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ACharged%20Commit%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1569,11 +1527,9 @@
         "id": "prod-015-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AFlow%20Velociti",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AFlow%20Velociti%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AFlow%20Velociti%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AFlow%20Velociti%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1610,10 +1566,9 @@
         "id": "prod-015-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AFlow%20Velociti",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AFlow%20Velociti%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AFlow%20Velociti%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1679,11 +1634,9 @@
         "id": "prod-016-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0APhantom%204",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0APhantom%204%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0APhantom%204%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0APhantom%204%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1720,10 +1673,9 @@
         "id": "prod-016-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0APhantom%204",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0APhantom%204%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0APhantom%204%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1789,11 +1741,9 @@
         "id": "prod-017-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1830,10 +1780,9 @@
         "id": "prod-017-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AAssert%2010%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1899,11 +1848,9 @@
         "id": "prod-018-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -1940,10 +1887,9 @@
         "id": "prod-018-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ABreathe%20E%C4%9Fitim%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2009,11 +1955,9 @@
         "id": "prod-019-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0ASurge%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0ASurge%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0ASurge%204%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0ASurge%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2050,10 +1994,9 @@
         "id": "prod-019-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0ASurge%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0ASurge%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0ASurge%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2119,11 +2062,9 @@
         "id": "prod-020-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ATriBase%20Reign",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ATriBase%20Reign%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ATriBase%20Reign%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ATriBase%20Reign%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2160,10 +2101,9 @@
         "id": "prod-020-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ATriBase%20Reign",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ATriBase%20Reign%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ATriBase%20Reign%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2229,11 +2169,9 @@
         "id": "prod-021-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0AModa%20Sportstyle",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0AModa%20Sportstyle%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0AModa%20Sportstyle%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0AModa%20Sportstyle%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2270,10 +2208,9 @@
         "id": "prod-021-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AModa%20Sportstyle",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AModa%20Sportstyle%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AModa%20Sportstyle%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2339,11 +2276,9 @@
         "id": "prod-022-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2380,10 +2315,9 @@
         "id": "prod-022-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0AEscape%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2449,11 +2383,9 @@
         "id": "prod-023-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ASurge%204%20AC",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ASurge%204%20AC%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ASurge%204%20AC%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ASurge%204%20AC%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2490,10 +2422,9 @@
         "id": "prod-023-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ASurge%204%20AC",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ASurge%204%20AC%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ASurge%204%20AC%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2559,11 +2490,9 @@
         "id": "prod-024-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AAssert%2010%20AC",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AAssert%2010%20AC%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AAssert%2010%20AC%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AAssert%2010%20AC%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2600,10 +2529,9 @@
         "id": "prod-024-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AAssert%2010%20AC",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AAssert%2010%20AC%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AAssert%2010%20AC%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2669,11 +2597,9 @@
         "id": "prod-025-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0ALockdown%207%20GS",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0ALockdown%207%20GS%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0ALockdown%207%20GS%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0ALockdown%207%20GS%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2710,10 +2636,9 @@
         "id": "prod-025-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ALockdown%207%20GS",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ALockdown%207%20GS%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ALockdown%207%20GS%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2779,11 +2704,9 @@
         "id": "prod-026-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2820,10 +2743,9 @@
         "id": "prod-026-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ARogue%204%20Ko%C5%9Fu%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2889,11 +2811,9 @@
         "id": "prod-027-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFlow%20Future%20X",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFlow%20Future%20X%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFlow%20Future%20X%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFlow%20Future%20X%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2930,10 +2850,9 @@
         "id": "prod-027-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFlow%20Future%20X",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFlow%20Future%20X%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFlow%20Future%20X%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -2999,11 +2918,9 @@
         "id": "prod-028-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ABPS%20Pursuit%203",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ABPS%20Pursuit%203%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ABPS%20Pursuit%203%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ABPS%20Pursuit%203%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3040,10 +2957,9 @@
         "id": "prod-028-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ABPS%20Pursuit%203",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ABPS%20Pursuit%203%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ABPS%20Pursuit%203%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3109,11 +3025,9 @@
         "id": "prod-029-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AScramjet%205",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AScramjet%205%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AScramjet%205%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AScramjet%205%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3150,10 +3064,9 @@
         "id": "prod-029-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AScramjet%205",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AScramjet%205%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AScramjet%205%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3219,11 +3132,9 @@
         "id": "prod-030-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AEssential%20GS",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AEssential%20GS%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AEssential%20GS%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AEssential%20GS%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3260,10 +3171,9 @@
         "id": "prod-030-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AEssential%20GS",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AEssential%20GS%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AEssential%20GS%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3329,11 +3239,9 @@
         "id": "prod-031-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ACharged%20Vantage",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ACharged%20Vantage%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ACharged%20Vantage%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ACharged%20Vantage%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3370,10 +3278,9 @@
         "id": "prod-031-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ACharged%20Vantage",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ACharged%20Vantage%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ACharged%20Vantage%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3439,11 +3346,9 @@
         "id": "prod-032-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0APlaytime%20Spor",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0APlaytime%20Spor%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0APlaytime%20Spor%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0APlaytime%20Spor%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3480,10 +3385,9 @@
         "id": "prod-032-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0APlaytime%20Spor",
+        "imageUrl": "/images/products/ayakkabi.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0APlaytime%20Spor%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0APlaytime%20Spor%20-%20Detay"
+          "/images/products/ayakkabi.jpg"
         ],
         "sizes": [
           {
@@ -3549,11 +3453,9 @@
         "id": "prod-033-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3586,10 +3488,9 @@
         "id": "prod-033-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ATech%202.0%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3651,11 +3552,9 @@
         "id": "prod-034-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ACompression%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ACompression%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ACompression%20Uzun%20Kollu%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ACompression%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3688,10 +3587,9 @@
         "id": "prod-034-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0ACompression%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0ACompression%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0ACompression%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3753,11 +3651,9 @@
         "id": "prod-035-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ARival%20Fleece%20Hoodie%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3790,10 +3686,9 @@
         "id": "prod-035-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3855,11 +3750,9 @@
         "id": "prod-036-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3892,10 +3785,9 @@
         "id": "prod-036-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AVanish%20Seamless%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -3957,11 +3849,9 @@
         "id": "prod-037-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -3994,10 +3884,9 @@
         "id": "prod-037-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -4059,11 +3948,9 @@
         "id": "prod-038-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ATech%20Polo",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ATech%20Polo%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ATech%20Polo%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0ATech%20Polo%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4096,10 +3983,9 @@
         "id": "prod-038-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ATech%20Polo",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ATech%20Polo%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0ATech%20Polo%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4161,11 +4047,9 @@
         "id": "prod-039-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AWoven%20Windbreaker",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AWoven%20Windbreaker%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AWoven%20Windbreaker%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AWoven%20Windbreaker%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -4198,10 +4082,9 @@
         "id": "prod-039-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AWoven%20Windbreaker",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AWoven%20Windbreaker%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AWoven%20Windbreaker%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -4263,11 +4146,9 @@
         "id": "prod-040-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4300,10 +4181,9 @@
         "id": "prod-040-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0ASportstyle%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4365,11 +4245,9 @@
         "id": "prod-041-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4402,10 +4280,9 @@
         "id": "prod-041-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Yar%C4%B1m%20Fermuar%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4467,11 +4344,9 @@
         "id": "prod-042-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AHeavyweight%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AHeavyweight%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AHeavyweight%20Atlet%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AHeavyweight%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4504,10 +4379,9 @@
         "id": "prod-042-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AHeavyweight%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AHeavyweight%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AHeavyweight%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4569,11 +4443,9 @@
         "id": "prod-043-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AArmour%20Fleece%20Sweat",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AArmour%20Fleece%20Sweat%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AArmour%20Fleece%20Sweat%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AArmour%20Fleece%20Sweat%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4606,10 +4478,9 @@
         "id": "prod-043-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AArmour%20Fleece%20Sweat",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AArmour%20Fleece%20Sweat%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AArmour%20Fleece%20Sweat%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -4671,11 +4542,9 @@
         "id": "prod-044-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -4708,10 +4577,9 @@
         "id": "prod-044-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0AWoven%20Graphic%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -4773,11 +4641,9 @@
         "id": "prod-045-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -4810,10 +4676,9 @@
         "id": "prod-045-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0ALaunch%20Run%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -4875,11 +4740,9 @@
         "id": "prod-046-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -4912,10 +4775,9 @@
         "id": "prod-046-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ARival%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -4977,11 +4839,9 @@
         "id": "prod-047-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AUnstoppable%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AUnstoppable%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AUnstoppable%20Pantolon%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AUnstoppable%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5014,10 +4874,9 @@
         "id": "prod-047-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0AUnstoppable%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0AUnstoppable%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=HeatGear%0AUnstoppable%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5079,11 +4938,9 @@
         "id": "prod-048-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ACompression%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ACompression%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ACompression%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ACompression%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5116,10 +4973,9 @@
         "id": "prod-048-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ACompression%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ACompression%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Project%20Rock%0ACompression%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5181,11 +5037,9 @@
         "id": "prod-049-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -5218,10 +5072,9 @@
         "id": "prod-049-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Flow%0ATech%20Mesh%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -5283,11 +5136,9 @@
         "id": "prod-050-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0AChallenger%20Antrenman",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0AChallenger%20Antrenman%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0AChallenger%20Antrenman%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0AChallenger%20Antrenman%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5320,10 +5171,9 @@
         "id": "prod-050-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AChallenger%20Antrenman",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AChallenger%20Antrenman%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20HOVR%0AChallenger%20Antrenman%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5385,11 +5235,9 @@
         "id": "prod-051-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AArmour%20Fleece%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AArmour%20Fleece%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AArmour%20Fleece%20Pantolon%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=HeatGear%0AArmour%20Fleece%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5422,10 +5270,9 @@
         "id": "prod-051-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AArmour%20Fleece%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AArmour%20Fleece%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=HeatGear%0AArmour%20Fleece%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5487,11 +5334,9 @@
         "id": "prod-052-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ASpeedpocket%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ASpeedpocket%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ASpeedpocket%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Project%20Rock%0ASpeedpocket%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5524,10 +5369,9 @@
         "id": "prod-052-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ASpeedpocket%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ASpeedpocket%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Project%20Rock%0ASpeedpocket%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5589,11 +5433,9 @@
         "id": "prod-053-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -5626,10 +5468,9 @@
         "id": "prod-053-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Flow%0AVanish%206%22%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -5691,11 +5532,9 @@
         "id": "prod-054-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ASportstyle%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ASportstyle%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ASportstyle%20Jogger%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20HOVR%0ASportstyle%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5728,10 +5567,9 @@
         "id": "prod-054-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ASportstyle%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ASportstyle%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20HOVR%0ASportstyle%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -5793,11 +5631,9 @@
         "id": "prod-055-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -5830,10 +5666,9 @@
         "id": "prod-055-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Solid%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -5895,11 +5730,9 @@
         "id": "prod-056-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMeridian%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMeridian%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMeridian%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMeridian%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -5932,10 +5765,9 @@
         "id": "prod-056-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMeridian%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMeridian%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMeridian%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -5997,11 +5829,9 @@
         "id": "prod-057-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ARival%20Fleece%20Hoodie%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6034,10 +5864,9 @@
         "id": "prod-057-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6099,11 +5928,9 @@
         "id": "prod-058-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASeamless%20Crop%20Top",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASeamless%20Crop%20Top%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASeamless%20Crop%20Top%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASeamless%20Crop%20Top%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6136,10 +5963,9 @@
         "id": "prod-058-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASeamless%20Crop%20Top",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASeamless%20Crop%20Top%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASeamless%20Crop%20Top%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6201,11 +6027,9 @@
         "id": "prod-059-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AVanish%20Enerji%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AVanish%20Enerji%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AVanish%20Enerji%20Atlet%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AVanish%20Enerji%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6238,10 +6062,9 @@
         "id": "prod-059-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AVanish%20Enerji%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AVanish%20Enerji%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AVanish%20Enerji%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6303,11 +6126,9 @@
         "id": "prod-060-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ACompression%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ACompression%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ACompression%20Uzun%20Kollu%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ACompression%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6340,10 +6161,9 @@
         "id": "prod-060-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0ACompression%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0ACompression%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0ACompression%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6405,11 +6225,9 @@
         "id": "prod-061-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6442,10 +6260,9 @@
         "id": "prod-061-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AUnstoppable%20Dokuma%20%C3%9Cst%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6507,11 +6324,9 @@
         "id": "prod-062-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AHeatGear%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AHeatGear%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AHeatGear%20Atlet%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AHeatGear%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6544,10 +6359,9 @@
         "id": "prod-062-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0AHeatGear%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0AHeatGear%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0AHeatGear%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6609,11 +6423,9 @@
         "id": "prod-063-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFeatherweight%20Sweat",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFeatherweight%20Sweat%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFeatherweight%20Sweat%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AFeatherweight%20Sweat%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6646,10 +6458,9 @@
         "id": "prod-063-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFeatherweight%20Sweat",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFeatherweight%20Sweat%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AFeatherweight%20Sweat%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6711,11 +6522,9 @@
         "id": "prod-064-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6748,10 +6557,9 @@
         "id": "prod-064-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ASportstyle%20Boxy%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6813,11 +6621,9 @@
         "id": "prod-065-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6850,10 +6656,9 @@
         "id": "prod-065-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0AColdGear%20Yar%C4%B1m%20Fermuar%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -6915,11 +6720,9 @@
         "id": "prod-066-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AMeridian%20Rib%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AMeridian%20Rib%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AMeridian%20Rib%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AMeridian%20Rib%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -6952,10 +6755,9 @@
         "id": "prod-066-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AMeridian%20Rib%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AMeridian%20Rib%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AMeridian%20Rib%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7017,11 +6819,9 @@
         "id": "prod-067-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7054,10 +6854,9 @@
         "id": "prod-067-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMotion%20Y%C3%BCksek%20Bel%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7119,11 +6918,9 @@
         "id": "prod-068-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7156,10 +6953,9 @@
         "id": "prod-068-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0AHeatGear%20Bike%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7221,11 +7017,9 @@
         "id": "prod-069-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7258,10 +7052,9 @@
         "id": "prod-069-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20HOVR%0ARival%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20HOVR%0ARival%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7323,11 +7116,9 @@
         "id": "prod-070-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7360,10 +7151,9 @@
         "id": "prod-070-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=HeatGear%0AFly%20By%20Ko%C5%9Fu%20%C5%9Eortu%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7425,11 +7215,9 @@
         "id": "prod-071-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AUnstoppable%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AUnstoppable%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AUnstoppable%20Pantolon%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AUnstoppable%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7462,10 +7250,9 @@
         "id": "prod-071-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AUnstoppable%20Pantolon",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AUnstoppable%20Pantolon%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Project%20Rock%0AUnstoppable%20Pantolon%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7527,11 +7314,9 @@
         "id": "prod-072-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0AVanish%20Seamless%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0AVanish%20Seamless%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0AVanish%20Seamless%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0AVanish%20Seamless%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7564,10 +7349,9 @@
         "id": "prod-072-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AVanish%20Seamless%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AVanish%20Seamless%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Flow%0AVanish%20Seamless%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7629,11 +7413,9 @@
         "id": "prod-073-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7666,10 +7448,9 @@
         "id": "prod-073-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20HOVR%0APlay%20Up%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -7731,11 +7512,9 @@
         "id": "prod-074-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7768,10 +7547,9 @@
         "id": "prod-074-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=HeatGear%0AColdGear%20K%C4%B1%C5%9F%20Tayt%C4%B1%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7833,11 +7611,9 @@
         "id": "prod-075-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMeridian%207%2F8%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMeridian%207%2F8%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMeridian%207%2F8%20Tayt%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Project%20Rock%0AMeridian%207%2F8%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7870,10 +7646,9 @@
         "id": "prod-075-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AMeridian%207%2F8%20Tayt",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AMeridian%207%2F8%20Tayt%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Project%20Rock%0AMeridian%207%2F8%20Tayt%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7935,11 +7710,9 @@
         "id": "prod-076-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -7972,10 +7745,9 @@
         "id": "prod-076-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Flow%0ASportstyle%20E%C5%9Fofman%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -8037,11 +7809,9 @@
         "id": "prod-077-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AStorm%20Run%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AStorm%20Run%20Mont%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AStorm%20Run%20Mont%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AStorm%20Run%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8074,10 +7844,9 @@
         "id": "prod-077-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AStorm%20Run%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AStorm%20Run%20Mont%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AStorm%20Run%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8139,11 +7908,9 @@
         "id": "prod-078-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8176,10 +7943,9 @@
         "id": "prod-078-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AOutrun%20R%C3%BCzgarl%C4%B1k%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8241,11 +8007,9 @@
         "id": "prod-079-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8278,10 +8042,9 @@
         "id": "prod-079-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AUnstoppable%20Dokuma%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8343,11 +8106,9 @@
         "id": "prod-080-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8380,10 +8141,9 @@
         "id": "prod-080-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AInsulated%20Yal%C4%B1t%C4%B1ml%C4%B1%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8445,11 +8205,9 @@
         "id": "prod-081-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8482,10 +8240,9 @@
         "id": "prod-081-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0AFeatherweight%20R%C3%BCzgarl%C4%B1k%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8547,11 +8304,9 @@
         "id": "prod-082-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8584,10 +8339,9 @@
         "id": "prod-082-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0AColdGear%20%C5%9Ei%C5%9Fme%20Yelek%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8649,11 +8403,9 @@
         "id": "prod-083-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8686,10 +8438,9 @@
         "id": "prod-083-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AMeridian%20Antrenman%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8751,11 +8502,9 @@
         "id": "prod-084-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8788,10 +8537,9 @@
         "id": "prod-084-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AForefront%20Ya%C4%9Fmurluk%20Mont%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8853,11 +8601,9 @@
         "id": "prod-085-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8890,10 +8636,9 @@
         "id": "prod-085-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ARival%20Fleece%20Fermuarl%C4%B1%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8955,11 +8700,9 @@
         "id": "prod-086-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AMotion%20Hafif%20Yelek",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AMotion%20Hafif%20Yelek%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AMotion%20Hafif%20Yelek%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0AMotion%20Hafif%20Yelek%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -8992,10 +8735,9 @@
         "id": "prod-086-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AMotion%20Hafif%20Yelek",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AMotion%20Hafif%20Yelek%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0AMotion%20Hafif%20Yelek%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -9057,11 +8799,9 @@
         "id": "prod-087-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9094,10 +8834,9 @@
         "id": "prod-087-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0ATech%20Big%20Logo%20Ti%C5%9F%C3%B6rt%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9159,11 +8898,9 @@
         "id": "prod-088-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ARival%20Fleece%20Hoodie%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9196,10 +8933,9 @@
         "id": "prod-088-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ARival%20Fleece%20Hoodie",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ARival%20Fleece%20Hoodie%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0ARival%20Fleece%20Hoodie%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9261,11 +8997,9 @@
         "id": "prod-089-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0APrototype%202.0%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0APrototype%202.0%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0APrototype%202.0%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0APrototype%202.0%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -9298,10 +9032,9 @@
         "id": "prod-089-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0APrototype%202.0%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0APrototype%202.0%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=ColdGear%0APrototype%202.0%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -9363,11 +9096,9 @@
         "id": "prod-090-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AArmour%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AArmour%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AArmour%20Fleece%20Jogger%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0AArmour%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -9400,10 +9131,9 @@
         "id": "prod-090-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AArmour%20Fleece%20Jogger",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AArmour%20Fleece%20Jogger%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Curry%20Brand%0AArmour%20Fleece%20Jogger%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -9465,11 +9195,9 @@
         "id": "prod-091-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AHeatGear%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AHeatGear%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AHeatGear%20Uzun%20Kollu%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AHeatGear%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9502,10 +9230,9 @@
         "id": "prod-091-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AHeatGear%20Uzun%20Kollu",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AHeatGear%20Uzun%20Kollu%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Unstoppable%0AHeatGear%20Uzun%20Kollu%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9567,11 +9294,9 @@
         "id": "prod-092-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMatch%20Play%20Polo",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMatch%20Play%20Polo%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMatch%20Play%20Polo%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AMatch%20Play%20Polo%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9604,10 +9329,9 @@
         "id": "prod-092-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMatch%20Play%20Polo",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMatch%20Play%20Polo%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=UA%20Charged%0AMatch%20Play%20Polo%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9669,11 +9393,9 @@
         "id": "prod-093-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -9706,10 +9428,9 @@
         "id": "prod-093-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1",
+        "imageUrl": "/images/products/pantolon.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=ColdGear%0AMotion%20E%C5%9Fofman%20Tak%C4%B1m%C4%B1%20-%20Detay"
+          "/images/products/pantolon.jpg"
         ],
         "sizes": [
           {
@@ -9771,11 +9492,9 @@
         "id": "prod-094-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASportstyle%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASportstyle%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASportstyle%20Atlet%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Curry%20Brand%0ASportstyle%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9808,10 +9527,9 @@
         "id": "prod-094-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASportstyle%20Atlet",
+        "imageUrl": "/images/products/tisort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASportstyle%20Atlet%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Curry%20Brand%0ASportstyle%20Atlet%20-%20Detay"
+          "/images/products/tisort.jpg"
         ],
         "sizes": [
           {
@@ -9873,11 +9591,9 @@
         "id": "prod-095-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AUnstoppable%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AUnstoppable%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AUnstoppable%20Ceket%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Unstoppable%0AUnstoppable%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -9910,10 +9626,9 @@
         "id": "prod-095-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AUnstoppable%20Ceket",
+        "imageUrl": "/images/products/mont.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AUnstoppable%20Ceket%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Unstoppable%0AUnstoppable%20Ceket%20-%20Detay"
+          "/images/products/mont.jpg"
         ],
         "sizes": [
           {
@@ -9975,11 +9690,9 @@
         "id": "prod-096-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AChallenger%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AChallenger%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AChallenger%20%C5%9Eort%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=UA%20Charged%0AChallenger%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -10012,10 +9725,9 @@
         "id": "prod-096-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AChallenger%20%C5%9Eort",
+        "imageUrl": "/images/products/sort.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AChallenger%20%C5%9Eort%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=UA%20Charged%0AChallenger%20%C5%9Eort%20-%20Detay"
+          "/images/products/sort.jpg"
         ],
         "sizes": [
           {
@@ -10077,11 +9789,9 @@
         "id": "prod-097-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10094,10 +9804,9 @@
         "id": "prod-097-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0AHustle%206.0%20S%C4%B1rt%20%C3%87antas%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10139,11 +9848,9 @@
         "id": "prod-098-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10156,10 +9863,9 @@
         "id": "prod-098-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AUndeniable%205.0%20Spor%20%C3%87anta%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10201,11 +9907,9 @@
         "id": "prod-099-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10218,10 +9922,9 @@
         "id": "prod-099-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABlitzing%20%C5%9Eapka%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10263,11 +9966,9 @@
         "id": "prod-100-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10280,10 +9981,9 @@
         "id": "prod-100-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=Unstoppable%0APerformance%203l%C3%BC%20%C3%87orap%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10325,11 +10025,9 @@
         "id": "prod-101-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0APlaymaker%20Matara%20950ml",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0APlaymaker%20Matara%20950ml%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0APlaymaker%20Matara%20950ml%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0APlaymaker%20Matara%20950ml%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10342,10 +10040,9 @@
         "id": "prod-101-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0APlaymaker%20Matara%20950ml",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0APlaymaker%20Matara%20950ml%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=UA%20Charged%0APlaymaker%20Matara%20950ml%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10387,11 +10084,9 @@
         "id": "prod-102-v1",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AContain%20Duo%20%C3%87anta",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AContain%20Duo%20%C3%87anta%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AContain%20Duo%20%C3%87anta%20-%20Yan",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AContain%20Duo%20%C3%87anta%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10404,10 +10099,9 @@
         "id": "prod-102-v2",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AContain%20Duo%20%C3%87anta",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AContain%20Duo%20%C3%87anta%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=ColdGear%0AContain%20Duo%20%C3%87anta%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10449,11 +10143,9 @@
         "id": "prod-103-v1",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka%20-%20Yan",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10466,10 +10158,9 @@
         "id": "prod-103-v2",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=Curry%20Brand%0AIso-Chill%20%C5%9Eapka%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10511,11 +10202,9 @@
         "id": "prod-104-v1",
         "colorName": "Antrasit",
         "colorHex": "#374151",
-        "imageUrl": "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1%20-%20Yan",
-          "https://placehold.co/800x1000/374151/f9fafb?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10528,10 +10217,9 @@
         "id": "prod-104-v2",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=Unstoppable%0ANo-Show%20%C3%87orap%206l%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10573,11 +10261,9 @@
         "id": "prod-105-v1",
         "colorName": "Lacivert",
         "colorHex": "#1e3a8a",
-        "imageUrl": "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1%20-%20Yan",
-          "https://placehold.co/800x1000/1e3a8a/ffffff?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10590,10 +10276,9 @@
         "id": "prod-105-v2",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=UA%20Charged%0ACrossbody%20Bel%20%C3%87antas%C4%B1%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10635,11 +10320,9 @@
         "id": "prod-106-v1",
         "colorName": "Kırmızı",
         "colorHex": "#991b1b",
-        "imageUrl": "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AAntrenman%20Eldiveni",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AAntrenman%20Eldiveni%20-%20On",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AAntrenman%20Eldiveni%20-%20Yan",
-          "https://placehold.co/800x1000/991b1b/ffffff?text=ColdGear%0AAntrenman%20Eldiveni%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10652,10 +10335,9 @@
         "id": "prod-106-v2",
         "colorName": "Siyah",
         "colorHex": "#111111",
-        "imageUrl": "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AAntrenman%20Eldiveni",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AAntrenman%20Eldiveni%20-%20On",
-          "https://placehold.co/800x1000/111111/f3f4f6?text=ColdGear%0AAntrenman%20Eldiveni%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10697,11 +10379,9 @@
         "id": "prod-107-v1",
         "colorName": "Zeytin Yeşili",
         "colorHex": "#365314",
-        "imageUrl": "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABileklik%202li",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABileklik%202li%20-%20On",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABileklik%202li%20-%20Yan",
-          "https://placehold.co/800x1000/365314/f7fee7?text=Curry%20Brand%0ABileklik%202li%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {
@@ -10714,10 +10394,9 @@
         "id": "prod-107-v2",
         "colorName": "Beyaz",
         "colorHex": "#e5e7eb",
-        "imageUrl": "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ABileklik%202li",
+        "imageUrl": "/images/products/canta.jpg",
         "galleryUrls": [
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ABileklik%202li%20-%20On",
-          "https://placehold.co/800x1000/e5e7eb/111111?text=Curry%20Brand%0ABileklik%202li%20-%20Detay"
+          "/images/products/canta.jpg"
         ],
         "sizes": [
           {

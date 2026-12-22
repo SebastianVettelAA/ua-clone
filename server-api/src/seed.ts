@@ -31,6 +31,33 @@ function makeImg(label: string, bg = '141414', fg = 'f3f4f6', size = '800x1000')
   return `https://placehold.co/${size}/${bg}/${fg}?text=${encodeURIComponent(label)}`
 }
 
+function getLocalProductImage(categorySlug: string, productName: string): string {
+  const name = productName.toLocaleLowerCase('tr-TR')
+  if (categorySlug.includes('ayakkabi')) return '/images/products/ayakkabi.jpg'
+  if (
+    categorySlug === 'kadin-mont-ve-ceket' ||
+    name.includes('mont') ||
+    name.includes('ceket') ||
+    name.includes('rüzgarlık') ||
+    name.includes('windbreaker') ||
+    name.includes('yelek')
+  ) {
+    return '/images/products/mont.jpg'
+  }
+  if (categorySlug === 'aksesuar-ve-canta') return '/images/products/canta.jpg'
+  if (name.includes('şort') || name.includes('sort')) return '/images/products/sort.jpg'
+  if (
+    name.includes('pantolon') ||
+    name.includes('jogger') ||
+    name.includes('eşofman') ||
+    name.includes('tayt') ||
+    categorySlug.includes('alt')
+  ) {
+    return '/images/products/pantolon.jpg'
+  }
+  return '/images/products/tisort.jpg'
+}
+
 const categoriesRaw: Omit<Category, 'productCount'>[] = [
   {
     id: 'cat-1',
@@ -38,7 +65,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Erkek Ayakkabı',
     gender: 'men',
     description: 'Koşu, antrenman ve günlük kullanım için yüksek performanslı erkek spor ayakkabılar.',
-    imageUrl: makeImg('Erkek Ayakkabi', '111111'),
+    imageUrl: '/images/products/ayakkabi.jpg',
     sortOrder: 1,
   },
   {
@@ -47,7 +74,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Kadın Ayakkabı',
     gender: 'women',
     description: 'Hafif ve destekleyici kadın koşu, stüdyo ve günlük spor ayakkabı modelleri.',
-    imageUrl: makeImg('Kadin Ayakkabi', '1f2937'),
+    imageUrl: '/images/products/ayakkabi.jpg',
     sortOrder: 2,
   },
   {
@@ -56,7 +83,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Çocuk Ayakkabı',
     gender: 'kids',
     description: 'Okul, oyun ve spor için dayanıklı ve esnek çocuk ayakkabıları.',
-    imageUrl: makeImg('Cocuk Ayakkabi', '374151'),
+    imageUrl: '/images/products/ayakkabi.jpg',
     sortOrder: 3,
   },
   {
@@ -65,7 +92,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Erkek Üst Giyim',
     gender: 'men',
     description: 'Ter tutmayan tişörtler, sweatshirtler ve performans üstleri.',
-    imageUrl: makeImg('Erkek Ust Giyim', '18181b'),
+    imageUrl: '/images/products/tisort.jpg',
     sortOrder: 4,
   },
   {
@@ -74,7 +101,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Erkek Alt Giyim',
     gender: 'men',
     description: 'Antrenman şortları, eşofman altları ve koşu taytları.',
-    imageUrl: makeImg('Erkek Alt Giyim', '27272a'),
+    imageUrl: '/images/products/pantolon.jpg',
     sortOrder: 5,
   },
   {
@@ -83,7 +110,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Kadın Üst Giyim',
     gender: 'women',
     description: 'Nefes alabilen spor üstleri, atletler ve kapüşonlu sweatshirtler.',
-    imageUrl: makeImg('Kadin Ust Giyim', '3f3f46'),
+    imageUrl: '/images/products/tisort.jpg',
     sortOrder: 6,
   },
   {
@@ -92,7 +119,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Kadın Tayt ve Alt',
     gender: 'women',
     description: 'Yüksek belli antrenman taytları, şortlar ve eşofman altları.',
-    imageUrl: makeImg('Kadin Tayt & Alt', '0f172a'),
+    imageUrl: '/images/products/pantolon.jpg',
     sortOrder: 7,
   },
   {
@@ -101,7 +128,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Kadın Mont ve Ceket',
     gender: 'women',
     description: 'Hafif rüzgarlıklar, yalıtımlı montlar ve günlük spor ceketler.',
-    imageUrl: makeImg('Kadin Mont & Ceket', '1e293b'),
+    imageUrl: '/images/products/mont.jpg',
     sortOrder: 8,
   },
   {
@@ -110,7 +137,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Çocuk Giyim',
     gender: 'kids',
     description: 'Hareket özgürlüğü sunan çocuk tişört, şort ve eşofman takımları.',
-    imageUrl: makeImg('Cocuk Giyim', '334155'),
+    imageUrl: '/images/products/tisort.jpg',
     sortOrder: 9,
   },
   {
@@ -119,7 +146,7 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
     name: 'Aksesuar ve Çanta',
     gender: 'unisex',
     description: 'Spor çantaları, sırt çantaları, şapkalar, çoraplar ve mataralar.',
-    imageUrl: makeImg('Aksesuar & Canta', '171717'),
+    imageUrl: '/images/products/canta.jpg',
     sortOrder: 10,
   },
 ]
@@ -278,28 +305,23 @@ for (const cat of categoriesRaw) {
     const id = `prod-${String(globalIdx).padStart(3, '0')}`
     const slug = `${slugify(fullName)}-${globalIdx}`
 
+    const localImg = getLocalProductImage(cat.slug, names[i])
+
     const variants: ProductVariant[] = [
       {
         id: `${id}-v1`,
         colorName: colorA.name,
         colorHex: `#${colorA.hex}`,
-        imageUrl: makeImg(`${col.name}\n${names[i]}`, colorA.hex, colorA.fg),
-        galleryUrls: [
-          makeImg(`${col.name}\n${names[i]} - On`, colorA.hex, colorA.fg),
-          makeImg(`${col.name}\n${names[i]} - Yan`, colorA.hex, colorA.fg),
-          makeImg(`${col.name}\n${names[i]} - Detay`, colorA.hex, colorA.fg),
-        ],
+        imageUrl: localImg,
+        galleryUrls: [localImg],
         sizes: getSizes(cat.slug, globalIdx),
       },
       {
         id: `${id}-v2`,
         colorName: colorB.name,
         colorHex: `#${colorB.hex}`,
-        imageUrl: makeImg(`${col.name}\n${names[i]}`, colorB.hex, colorB.fg),
-        galleryUrls: [
-          makeImg(`${col.name}\n${names[i]} - On`, colorB.hex, colorB.fg),
-          makeImg(`${col.name}\n${names[i]} - Detay`, colorB.hex, colorB.fg),
-        ],
+        imageUrl: localImg,
+        galleryUrls: [localImg],
         sizes: getSizes(cat.slug, globalIdx + 3),
       },
     ]
