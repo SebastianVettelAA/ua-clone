@@ -97,11 +97,11 @@ const categoriesRaw: Omit<Category, 'productCount'>[] = [
   },
   {
     id: 'cat-8',
-    slug: 'spor-sutyenleri',
-    name: 'Spor Sütyenleri',
+    slug: 'kadin-mont-ve-ceket',
+    name: 'Kadın Mont ve Ceket',
     gender: 'women',
-    description: 'Düşük, orta ve yüksek destekli ergonomik spor sütyeni serileri.',
-    imageUrl: makeImg('Spor Sutyenleri', '1e293b'),
+    description: 'Hafif rüzgarlıklar, yalıtımlı montlar ve günlük spor ceketler.',
+    imageUrl: makeImg('Kadin Mont & Ceket', '1e293b'),
     sortOrder: 8,
   },
   {
@@ -208,7 +208,7 @@ const productNameTemplates: Record<string, string[]> = {
   'erkek-alt-giyim': ['Woven Graphic Şort', 'Launch Run Şort', 'Rival Fleece Jogger', 'Unstoppable Pantolon', 'Compression Tayt', 'Tech Mesh Şort', 'Challenger Antrenman', 'Armour Fleece Pantolon', 'Speedpocket Tayt', 'Vanish 6" Şort', 'Sportstyle Jogger'],
   'kadin-ust-giyim': ['Tech Solid Tişört', 'Meridian Ceket', 'Rival Fleece Hoodie', 'Seamless Crop Top', 'Vanish Enerji Atlet', 'Compression Uzun Kollu', 'Unstoppable Dokuma Üst', 'HeatGear Atlet', 'Featherweight Sweat', 'Sportstyle Boxy Tişört', 'ColdGear Yarım Fermuar'],
   'kadin-tayt-ve-alt': ['Meridian Rib Tayt', 'Motion Yüksek Bel Tayt', 'HeatGear Bike Şort', 'Rival Fleece Jogger', 'Fly By Koşu Şortu', 'Unstoppable Pantolon', 'Vanish Seamless Tayt', 'Play Up Şort', 'ColdGear Kış Taytı', 'Meridian 7/8 Tayt', 'Sportstyle Eşofman'],
-  'spor-sutyenleri': ['Infinity Mid 2.0', 'Infinity Low 2.0', 'Infinity High 2.0', 'Crossback Mid', 'Seamless Low Long', 'SmartForm Rush', 'HeatGear Armour Mid', 'Continuum High', 'Meridian Wrap Low', 'Vanish Seamless Mid'],
+  'kadin-mont-ve-ceket': ['Storm Run Mont', 'Outrun Rüzgarlık Ceket', 'Unstoppable Dokuma Ceket', 'Insulated Yalıtımlı Mont', 'Featherweight Rüzgarlık', 'ColdGear Şişme Yelek', 'Meridian Antrenman Ceket', 'Forefront Yağmurluk Mont', 'Rival Fleece Fermuarlı Ceket', 'Motion Hafif Yelek'],
   'cocuk-giyim': ['Tech Big Logo Tişört', 'Rival Fleece Hoodie', 'Prototype 2.0 Şort', 'Armour Fleece Jogger', 'HeatGear Uzun Kollu', 'Match Play Polo', 'Motion Eşofman Takımı', 'Sportstyle Atlet', 'Unstoppable Ceket', 'Challenger Şort'],
   'aksesuar-ve-canta': ['Hustle 6.0 Sırt Çantası', 'Undeniable 5.0 Spor Çanta', 'Blitzing Şapka', 'Performance 3lü Çorap', 'Playmaker Matara 950ml', 'Contain Duo Çanta', 'Iso-Chill Şapka', 'No-Show Çorap 6lı', 'Crossbody Bel Çantası', 'Antrenman Eldiveni', 'Bileklik 2li'],
 }
@@ -221,7 +221,7 @@ const sportsByCategory: Record<string, SportType[]> = {
   'erkek-alt-giyim': ['training', 'running', 'football', 'outdoor'],
   'kadin-ust-giyim': ['training', 'running', 'sportstyle', 'outdoor'],
   'kadin-tayt-ve-alt': ['training', 'running', 'sportstyle'],
-  'spor-sutyenleri': ['training', 'running', 'sportstyle'],
+  'kadin-mont-ve-ceket': ['outdoor', 'running', 'sportstyle'],
   'cocuk-giyim': ['training', 'football', 'basketball', 'sportstyle'],
   'aksesuar-ve-canta': ['training', 'running', 'outdoor', 'golf'],
 }
@@ -388,7 +388,7 @@ const campaigns: Campaign[] = [
     id: 'cmp-4',
     slug: 'kadin-tayt-set',
     title: 'Kadın Stüdyo Seçkisi',
-    subtitle: 'Tayt ve spor sütyeni kombinasyonlarında özel fiyatlar.',
+    subtitle: 'Tayt ve hafif ceket kombinasyonlarında özel fiyatlar.',
     discountText: '%20 Avantaj',
     bannerImageUrl: makeImg('KADIN STUDYO SECKISI', '1e293b', 'f472b6', '1400x500'),
     targetUrl: '/category/kadin-tayt-ve-alt',

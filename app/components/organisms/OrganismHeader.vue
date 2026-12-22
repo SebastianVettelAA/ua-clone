@@ -170,7 +170,7 @@ const menuItems: MegaMenuItem[] = [
           { label: 'Tişörtler', to: '/category/kadin-ust-giyim?search=Tişört' },
           { label: 'Sweat ve Kapüşonlular', to: '/category/kadin-ust-giyim?search=Sweat' },
           { label: 'Atletler', to: '/category/kadin-ust-giyim?search=Atlet' },
-          { label: 'Spor Sütyenleri', to: '/category/spor-sutyenleri' },
+          { label: 'Mont ve Ceket', to: '/category/kadin-mont-ve-ceket' },
         ],
       },
       {

@@ -35,7 +35,7 @@ const MEN_CHILDREN: SidebarCategoryLink[] = [
 const WOMEN_CHILDREN: SidebarCategoryLink[] = [
   { label: 'Üst Giyim', to: '/category/kadin-ust-giyim' },
   { label: 'Tayt ve Alt', to: '/category/kadin-tayt-ve-alt' },
-  { label: 'Spor Sütyenleri', to: '/category/spor-sutyenleri' },
+  { label: 'Mont ve Ceket', to: '/category/kadin-mont-ve-ceket' },
   { label: 'Ayakkabı', to: '/category/kadin-ayakkabi' },
   { label: 'Aksesuar', to: '/category/aksesuar-ve-canta' },
   { label: 'Koleksiyon', to: '/collection/ua-flow' },
@@ -61,7 +61,7 @@ const CATEGORY_MAP: Record<string, CategoryContext> = {
   },
   kadin: {
     title: 'Kadın',
-    description: 'Kadın üst giyim, tayt, spor sütyeni, ayakkabı ve aksesuarları.',
+    description: 'Kadın üst giyim, tayt, mont ve ceket, ayakkabı ve aksesuarları.',
     parentSlug: null,
     genderFilter: 'women',
     breadcrumbs: [{ label: 'Kadın' }],
@@ -160,20 +160,20 @@ const CATEGORY_MAP: Record<string, CategoryContext> = {
       { label: 'Eşofman Altları', to: '/category/kadin-tayt-ve-alt?search=Eşofman', query: 'Eşofman' },
     ],
   },
-  'spor-sutyenleri': {
-    title: 'Spor Sütyenleri',
-    description: 'Düşük, orta ve yüksek destekli ergonomik spor sütyeni serileri.',
+  'kadin-mont-ve-ceket': {
+    title: 'Kadın Mont ve Ceket',
+    description: 'Hafif rüzgarlıklar, yalıtımlı montlar ve günlük spor ceketler.',
     parentSlug: 'kadin',
     breadcrumbs: [
       { label: 'Kadın', to: '/category/kadin' },
-      { label: 'Spor Sütyenleri' },
+      { label: 'Mont ve Ceket' },
     ],
-    sidebarHeading: 'Spor Sütyenleri',
-    sidebarHeadingTo: '/category/spor-sutyenleri',
+    sidebarHeading: 'Mont ve Ceket',
+    sidebarHeadingTo: '/category/kadin-mont-ve-ceket',
     sidebarLinks: [
-      { label: 'Yüksek Destek', to: '/category/spor-sutyenleri?search=Yüksek', query: 'Yüksek' },
-      { label: 'Orta Destek', to: '/category/spor-sutyenleri?search=Orta', query: 'Orta' },
-      { label: 'Düşük Destek', to: '/category/spor-sutyenleri?search=Düşük', query: 'Düşük' },
+      { label: 'Montlar', to: '/category/kadin-mont-ve-ceket?search=Mont', query: 'Mont' },
+      { label: 'Ceketler', to: '/category/kadin-mont-ve-ceket?search=Ceket', query: 'Ceket' },
+      { label: 'Yelekler', to: '/category/kadin-mont-ve-ceket?search=Yelek', query: 'Yelek' },
     ],
   },
   'kadin-ayakkabi': {

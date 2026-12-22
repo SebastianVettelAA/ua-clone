@@ -71,11 +71,11 @@
   },
   {
     "id": "cat-8",
-    "slug": "spor-sutyenleri",
-    "name": "Spor Sütyenleri",
+    "slug": "kadin-mont-ve-ceket",
+    "name": "Kadın Mont ve Ceket",
     "gender": "women",
-    "description": "Düşük, orta ve yüksek destekli ergonomik spor sütyeni serileri.",
-    "imageUrl": "https://placehold.co/800x1000/1e293b/f3f4f6?text=Spor%20Sutyenleri",
+    "description": "Hafif rüzgarlıklar, yalıtımlı montlar ve günlük spor ceketler.",
+    "imageUrl": "https://placehold.co/800x1000/1e293b/f3f4f6?text=Kadin%20Mont%20%26%20Ceket",
     "sortOrder": 8,
     "productCount": 10
   },
