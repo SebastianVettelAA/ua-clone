@@ -50,6 +50,6 @@ Bu rehber, hocanın duyurusuna uygun olarak **hem arayüzü hem de kodu** göste
 - **Render Modları (`nuxt.config.ts`):** `routeRules` üzerinden hangi sayfaların SSR (6+), SSG (7) ve CSR (12) olduğunu kısaca göster.
 
 ### 3:45 – 4:30 | Express API, Firebase & AI Süreci
-- `server-api/src/index.ts` (14 uçlu Express 5 API, `json-server` yok) ve `server-api/data/` (107 ürün, 10 kategori, 8 koleksiyon).
-- Firebase Auth (E-posta/Şifre + Google ile Giriş) ve `firestore.rules`.
-- Kök dizindeki `AGENTS.md`, `AI-LOG.md` (11+ kayıt) ve `git log --oneline` ile küçük/anlamlı commit disiplinini gösterip bitir.
+- `server-api/src/index.ts` (14 uçlu Express 5 API, `json-server` yok) ve `server-api/data/` (107 ürün, 10 kategori, 8 koleksiyon) ile `public/images/products/` (beyaz arka planlı 6 yerel ürün görseli).
+- Firebase Auth (E-posta/Şifre + Google ile Giriş), ürün detayında Firestore yorum ekleme/silme ve `firestore.rules`.
+- Kök dizindeki `AGENTS.md`, `AI-LOG.md` (14 kayıt), `RAPOR.md` ve `git log --oneline` ile küçük/anlamlı commit disiplinini gösterip bitir.

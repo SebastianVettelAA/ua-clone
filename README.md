@@ -3,14 +3,14 @@
 Under Armour Türkiye (`https://www.underarmour.com.tr/`) e-ticaret sitesinin eğitim amaçlı ön yüz klonudur.
 
 - **Seçim gerekçesi:** Erkek, kadın, çocuk, ayakkabı, koleksiyon/seri, outlet ve mağaza yapısıyla en az 15 sayfa gereksinimini fazlasıyla karşılar. Tek marka sitesi olduğu için Express API'deki **"en az 8 marka"** gereksinimi UA'nın alt serileriyle (*UA HOVR, UA Charged, HeatGear, ColdGear, Project Rock, Curry Brand, UA Flow, Unstoppable*) modellenmiştir.
-- **Telif ve etik:** Gerçek logo, fotoğraf veya metin kopyalanmamış; scraping yapılmamıştır. Tüm ürün verileri ve yer tutucu görseller (`placehold.co`) eğitim amaçlı üretilmiştir.
+- **Görseller ve telif:** Ürün ve kategori görselleri `public/images/products/` altında mankensiz, düz beyaz arka planlı 6 yerel stüdyo görselinden (`ayakkabi.jpg`, `tisort.jpg`, `pantolon.jpg`, `mont.jpg`, `sort.jpg`, `canta.jpg`) oluşur. Kampanya/banner yer tutucuları eğitim amaçlıdır.
 
 ## Teknoloji Yığını
 
 - **Frontend:** Nuxt 4 (`app/` dizin yapısı, Nuxt 3 API uyumlu), Vue 3 (`<script setup lang="ts">`), TypeScript (`strict: true`), Pinia, Tailwind CSS
 - **Mimari:** Atomic Design (`atoms` / `molecules` / `organisms` / `layouts` / `pages`)
 - **Katalog API:** Özel Express 5 + TypeScript sunucusu (`server-api/`, port `3001`, yerel `.json` dosyaları; `json-server` kullanılmaz)
-- **Kullanıcı Verisi:** Firebase Authentication + Cloud Firestore (`firestore.rules` dahil)
+- **Kullanıcı Verisi:** Firebase Authentication (E-posta/Şifre + Google ile Giriş) + Cloud Firestore (profil, sepet, favori, adres, sipariş ve ürün yorumları; `firestore.rules` dahil)
 
 ## Kurulum ve Çalıştırma
 
@@ -63,16 +63,20 @@ npm run generate
 │   ├── middleware/         # auth, guest, cart-not-empty
 │   ├── plugins/            # firebase.client.ts
 │   ├── types/              # Merkezi TypeScript arayüzleri (catalog, user, api)
-│   ├── utils/              # format.ts (TRY, tarih, etiketler)
+│   ├── utils/              # format.ts (TRY, tarih, etiketler), categoryTree.ts (kategori hiyerarşisi)
 │   ├── app.vue
 │   └── error.vue
+├── public/
+│   └── images/products/    # 6 yerel stüdyo ürün görseli (beyaz arka plan, mankensiz)
 ├── server-api/
 │   ├── src/                # Express 5 sunucusu (index.ts, seed.ts, types.ts)
 │   └── data/               # 107 ürün, 10 kategori, 8 koleksiyon, 4 kampanya, 5 banner, 6 mağaza
 ├── firestore.rules         # Cloud Firestore güvenlik kuralları
 ├── nuxt.config.ts          # routeRules, runtimeConfig, strict TS
 ├── AGENTS.md               # Yapay zeka ajanı kural dosyası
-├── AI-LOG.md               # Yapay zeka kullanım günlüğü (10 kayıt)
+├── AI-LOG.md               # Yapay zeka kullanım günlüğü (14 kayıt)
+├── VIDEO-REHBERI.md        # 3–5 dk demo video çekim rehberi
+├── RAPOR.md                # Kısa proje raporu (en çok 2 sayfa)
 └── .env.example
 ```
 

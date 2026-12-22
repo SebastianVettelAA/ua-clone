@@ -34,8 +34,8 @@ Hedef site olarak kategori çeşitliliği, mega menü yapısı ve filtreleme ak�
 
 - **Gizli Dosya ve Dış Hesap Kurulumları:** Güvenlik politikaları gereği yapay zeka `.env` dosyasını oluşturamadı/okuyamadı; Firebase proje kurulumu, Blaze bütçe uyarısı, E-posta/Şifre ve Google sağlayıcılarının açılması ve `firestore.rules` yayınlanması elle yapıldı.
 - **Build Çalıştırma:** `.env` erişim kısıtı nedeniyle `npm run build` ve `npm run generate` doğrulamaları yerel PowerShell terminalinde öğrenci tarafından çalıştırıldı.
-- **Görsel ve İçerik Uygunluğu:** İlk aşamada kategori tasarımında uygun görülmeyen *Spor Sütyenleri* bölümü öğrenci geri bildirimiyle kaldırılıp *Kadın Mont ve Ceket* ile değiştirildi; görsel kaynakları ve hedef siteyle birebir görünüm uyumu manuel gözden geçirildi.
-- **Tasarım İnce Ayarları:** Mega menü hover davranışı, karartma opaklığı ve hiyerarşik kategori kenar çubuğu (sidebar) ekran görüntüleri incelenerek adım adım revize edildi.
+- **Görsel ve İçerik Uygunluğu:** İlk aşamada kategori tasarımında uygun görülmeyen *Spor Sütyenleri* bölümü öğrenci geri bildirimiyle kaldırılıp *Kadın Mont ve Ceket* (`kadin-mont-ve-ceket`) ile değiştirildi. Ayrıca yer tutucu ürün görselleri yerine düz beyaz arka planlı, mankensiz ve logosuz 6 yerel stüdyo görseli (`public/images/products/`) üretilip `seed.ts` ile tüm kategori ve ürünlere bağlandı.
+- **Tasarım ve Auth İnce Ayarları:** Mega menü hover davranışı, karartma opaklığı, hiyerarşik kategori kenar çubuğu (sidebar), Google ile Giriş ve ürün detayında Firestore yorum ekleme/silme akışları ekran görüntüleri ve testlerle adım adım tamamlandı.
 
 ## 5. Sonuç
 
